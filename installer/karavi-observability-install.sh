@@ -674,7 +674,7 @@ function verify_karavi_observability() {
     return
   fi
   verify_k8s_versions "1.35" "1.37"
-  verify_openshift_versions "4.19" "4.22"
+  verify_openshift_versions "4.18" "5.0"
   verify_helm_3
 }
 
